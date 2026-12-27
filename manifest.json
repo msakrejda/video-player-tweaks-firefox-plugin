@@ -1,0 +1,50 @@
+{
+  "manifest_version": 3,
+  "name": "Video Player Tweaks",
+  "version": "0.1.0",
+  "description": "Consistent keyboard controls and English subtitles across streaming sites.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "video-player-tweaks@local",
+      "strict_min_version": "140.0",
+      "data_collection_permissions": { "required": ["none"] }
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.netflix.com/*",
+        "*://*.disneyplus.com/*",
+        "*://tv.apple.com/*",
+        "*://*.primevideo.com/*",
+        "*://*.amazon.com/*",
+        "*://*.max.com/*",
+        "*://*.hbomax.com/*"
+      ],
+      "js": ["src/page.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    },
+    {
+      "matches": [
+        "*://*.netflix.com/*",
+        "*://*.disneyplus.com/*",
+        "*://tv.apple.com/*",
+        "*://*.primevideo.com/*",
+        "*://*.amazon.com/*",
+        "*://*.max.com/*",
+        "*://*.hbomax.com/*"
+      ],
+      "js": [
+        "src/parsers.js",
+        "src/bridge.js",
+        "src/adapters.js",
+        "src/overlay.js",
+        "src/subtitles.js",
+        "src/main.js"
+      ],
+      "css": ["src/overlay.css"],
+      "run_at": "document_start"
+    }
+  ]
+}
