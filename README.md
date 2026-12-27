@@ -9,7 +9,7 @@ A Firefox extension giving Netflix, Disney+, Apple TV, Prime Video and Max the s
 | f | Toggle fullscreen |
 | Esc | Leave fullscreen |
 | c | Toggle English subtitles |
-| r | "What did they say?": back 10s, with English subtitles until you catch up |
+| r | "What was that?": back 10s, with English subtitles on for replayed section |
 | Alt+Shift+H | Status panel: what the extension can see on this page |
 
 Keys are left alone while you type and on pages that aren't playing a title.

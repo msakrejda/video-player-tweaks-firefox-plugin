@@ -61,7 +61,7 @@
     const resumeAt = video.currentTime;
     if (seekBy(video, -SEEK_SECONDS)) {
       subtitles.showUntil(resumeAt);
-      overlay.toast('⏪ What did they say?');
+      overlay.toast('⏪ What was that?');
     }
   }
 
